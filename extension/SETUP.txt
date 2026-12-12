@@ -1,0 +1,12 @@
+RUNWAY FOR CHROME
+
+1. Export a backup before switching copies or reloading an extension.
+2. Run the build from the repository README. Choose the personal build for autofill and PDFs.
+3. Open chrome://extensions, enable Developer mode and load the generated Runway-Chrome folder unpacked. Pin Runway.
+4. Open the tracker from the popup. Use Restore backup once to transfer existing records from another copy.
+5. Save a job and review the description. Open the application, sign in and check the employer domain.
+6. Open Runway on the form and verify the selected role. If needed, highlight job text and use the capture action. Review any generated PDF before attaching.
+7. With a personal build, check the profile fields and optionally select the PDF checkbox. Click Fill blank fields. File selection may upload the PDF immediately.
+8. Check the answers and submit yourself. When the employer confirms receipt, click I submitted to record the application.
+
+Custom widgets, sign-in, cross-origin frames and some upload controls require manual entry. The extension does not monitor email. Keep personal builds and backups private.

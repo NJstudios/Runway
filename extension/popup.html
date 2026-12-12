@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Runway</title>
+<link rel="stylesheet" href="popup.css"></head><body>
+<header><b>Runway</b><button id="open">Open tracker</button></header>
+<main>
+<label>Saved opportunity<select id="jobs"></select></label>
+<p id="origin"></p><p id="match"></p>
+<div id="actions" hidden>
+<button id="capture">Use selected job description</button>
+<section id="personal" hidden>
+<details><summary>Details used for autofill</summary><div id="profile"></div></details>
+<label class="check"><input type="checkbox" id="attach"> Attach PDF if a résumé field is available</label>
+<button id="fill" class="primary">Fill blank fields</button>
+<button id="download">Download PDF</button>
+</section>
+<button id="mark">I submitted</button>
+</div>
+<p id="notice" role="status">Sign in first. Review all answers and submit on the employer’s website.</p>
+</main>
+<script src="template.js"></script><script src="resume.js"></script><script src="popup.js"></script>
+</body></html>
